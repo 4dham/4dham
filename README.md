@@ -21,7 +21,7 @@ Currently grinding through TCM Security's PT path.
 
 🛠️ What I'm Building
 - **whale-analyzer** - DNS tracker to hunt ad companies and privacy leaks `Python | DNS`
-- **PT Lab Writeups** ### 📝 Latest: [TryHackMe Writeups - Top 8%](https://github.com/4dham/tryhackme-writeups) - My live Offensive journey - Documenting my practical learning journey
+- **PT Lab Writeups** ### 📝 Latest: [TryHackMe Writeups - Top 6%](https://github.com/4dham/tryhackme-writeups) - My live Offensive journey - Documenting my practical learning journey
 - **Port Scanner (WIP)** - Next project while learning networking
 ---
 🎯 Current Focus
