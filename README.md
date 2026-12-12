@@ -39,3 +39,6 @@ Currently grinding through TCM Security's PT path.
 Learning in public - Every commit is a step forward.
 ---
 "The quieter you become, the more you are able to hear" - Focus, Learn, Pwn
+
+🏅 Certifications
+- **Jr Penetration Tester Learning Path** - TryHackMe, 12 Dec 2026 (95h 25m) - [Verify on TryHackMe](https://tryhackme.com/p/AdhamH)
