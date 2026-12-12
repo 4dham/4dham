@@ -32,6 +32,9 @@ Currently grinding through TCM Security's PT path.
 > Location: Damietta, Egypt [OPEN TO INTERNSHIPS]
 ```
 
+🏅 Certifications
+- **Jr Penetration Tester Learning Path** - TryHackMe, 12 Dec 2026 (95h 25m) - [Verify on TryHackMe](https://tryhackme.com/p/AdhamH)
+
 📊 GitHub Stats
 Learning in public - Every commit is a step forward.
 ---
