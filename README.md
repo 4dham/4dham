@@ -9,7 +9,7 @@ root@adham:~# whoami
 
 root@adham:~# cat about.txt
 I'm a cybersecurity student from Damietta, Egypt, focused on Offensive Security.
-Currently grinding through TCM Security's PT path.
+Completed TCM Security's Jr Penetration Tester path. Next up: the PNPT.
 ```
 
 ### 🌐 Portfolio: [4dham.github.io](https://4dham.github.io)
