@@ -21,7 +21,7 @@ Completed TCM Security's Jr Penetration Tester path. Next up: the PNPT.
 
 🛠️ What I'm Building
 - **whale-analyzer** - DNS tracker to hunt ad companies and privacy leaks `Python | DNS`
-- **PT Lab Writeups** ### 📝 Latest: [TryHackMe Writeups - Top 3%](https://github.com/4dham/tryhackme-writeups) - My live Offensive journey - Documenting my practical learning journey
+- **PT Lab Writeups** ### 📝 Latest: [TryHackMe Writeups - Top 2%](https://github.com/4dham/tryhackme-writeups) - My live Offensive journey - Documenting my practical learning journey
 - **Port Scanner (WIP)** - Next project while learning networking
 ---
 🎯 Current Focus
